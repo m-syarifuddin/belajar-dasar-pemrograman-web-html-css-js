@@ -1,0 +1,62 @@
+# Student Notes – Submission Belajar Dasar Pemrograman Web
+
+## 📌 Deskripsi Project
+Project ini adalah website edukasi mini berjudul **“Belajar HTML Dasar”** yang dibuat menggunakan semantic HTML, Flexbox, responsive layout, serta JavaScript DOM untuk fitur Dark Mode.
+
+Website berisi materi pengenalan HTML, struktur dasar HTML, contoh elemen dasar, serta biodata dan foto pada bagian aside.
+
+## 📌 Fitur yang Dibuat
+
+### 1. Struktur Semantic HTML Lengkap
+- Menggunakan elemen `header`, `main`, `footer`, `article`, dan `aside`.
+- Semua elemen ditempatkan sesuai aturan semantic HTML.
+- Alur struktur sudah benar (header → main → footer).
+- Tidak ada duplikasi elemen `main`.
+
+### 2. Layout Menggunakan Flexbox
+- Seluruh layout disusun menggunakan Flexbox, tidak menggunakan Bootstrap atau library lain.
+- Layout antara `article` dan `aside` disusun secara proporsional (3:1).
+- Flexbox dipakai untuk desktop, tablet, dan mobile.
+
+### 3. Responsiveness (Mobile, Tablet, Desktop)
+- Menggunakan **media queries** untuk tampilan layar kecil dan sedang.
+- Tampilan rapi dan tidak terjadi overflow pada resolusi mana pun.
+- Penataan ulang struktur pada mobile agar lebih nyaman dibaca.
+
+### 4. JavaScript DOM Manipulation – Dark Mode Toggle
+Fitur tambahan menggunakan JavaScript:
+- Tombol **MODE** di header akan menyalakan atau mematikan Dark Mode.
+- JavaScript menambahkan class `dark` pada `<body>`.
+- Mengubah warna background, teks, header, article, aside, dan footer.
+
+Cara Pakai:
+1. Tekan tombol MODE.
+2. Tema otomatis berubah terang ↔ gelap.
+
+### 5. Tampilan Modern dan Bersih
+- Menggunakan Google Fonts (Poppins).
+- Warna lembut dan modern.
+- Padding, margin, dan radius disusun agar profesional.
+
+## 📌 Struktur Folder Project
+project-folder/
+│── index.html
+│── styles/
+│ └── style.css
+│── scripts/
+│ └── script.js
+└── images/
+└── profile.jpg
+
+## 📌 Tools dan Teknologi
+- HTML5 (Semantic Elements)
+- CSS3 (Flexbox + Responsive)
+- JavaScript DOM
+- Media Queries
+- Google Fonts
+
+## 📌 Catatan Tambahan
+- Foto pada aside menggunakan `profile.jpg` yang diletakkan pada folder `images/`.
+- Website sudah dicek pada mobile, tablet, dan desktop.
+- Tidak menggunakan library CSS (Bootstrap/Materialize) sesuai aturan submission.
+- Tema **bukan** Bandung sehingga sesuai kriteria Dicoding.

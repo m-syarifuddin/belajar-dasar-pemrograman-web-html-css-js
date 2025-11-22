@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Belajar HTML Dasar</title>
+
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="styles/style.css" />
+</head>
+
+<body>
+
+    <header>
+        <h1>Belajar HTML Dasar</h1>
+
+        <nav>
+            <ul>
+                <li><a href="index.html">Beranda</a></li>
+                <li><a href="#">Artikel</a></li>
+                <li><a href="#">Kontak</a></li>
+            </ul>
+        </nav>
+
+
+        <button id="toggle-mode" class="btn-toggle">Mode</button>
+    </header>
+
+    <main>
+        <div class="container">
+
+            <article>
+                <header>
+                    <h2>Pengenalan HTML untuk Pemula</h2>
+                </header>
+
+                <p>
+                    HTML (HyperText Markup Language) adalah bahasa standar untuk membuat struktur dasar halaman web.
+                    Setiap halaman web yang kamu buka di browser itu dibangun menggunakan HTML.
+                    HTML bekerja menggunakan kumpulan tag yang mengatur bagaimana konten ditampilkan.
+                </p>
+
+                <h3>Struktur Dasar Dokumen HTML</h3>
+                <p>Struktur minimal dokumen HTML adalah sebagai berikut:</p>
+
+                <pre>
+&lt;!DOCTYPE html&gt;
+&lt;html&gt;
+&lt;head&gt;
+    &lt;title&gt;Judul Halaman&lt;/title&gt;
+&lt;/head&gt;
+&lt;body&gt;
+    Konten halaman
+&lt;/body&gt;
+&lt;/html&gt;
+                </pre>
+
+                <h3>Tag-Tag HTML yang Sering Digunakan</h3>
+                <ul>
+                    <li><b>&lt;h1&gt; - &lt;h6&gt;</b> → Untuk judul (heading)</li>
+                    <li><b>&lt;p&gt;</b> → Untuk paragraf</li>
+                    <li><b>&lt;img&gt;</b> → Untuk menampilkan gambar</li>
+                    <li><b>&lt;a&gt;</b> → Untuk membuat hyperlink</li>
+                    <li><b>&lt;div&gt;</b> → Untuk membungkus elemen</li>
+                </ul>
+
+                <h3>Contoh Sederhana Penggunaan HTML</h3>
+                <pre>
+&lt;h1&gt;Halo Dunia!&lt;/h1&gt;
+&lt;p&gt;Ini adalah paragraf pertama saya.&lt;/p&gt;
+&lt;a href="https://example.com"&gt;Kunjungi Website&lt;/a&gt;
+                </pre>
+
+                <footer>
+                    <p>Ditulis sebagai materi edukasi HTML dasar.</p>
+                </footer>
+            </article>
+
+            <aside>
+                <img src="images/profil.jpg" alt="Foto Profil" />
+                <h3>Biodata Singkat</h3>
+                <ul>
+                    <li>Nama: M. Syarifuddin</li>
+                    <li>Hobi: Belajar Web Development</li>
+                </ul>
+            </aside>
+
+        </div>
+    </main>
+
+    <footer>
+
+        <div class="social-links">
+            <a href="https://github.com/syarifuddinveloper" target="_blank">🐱 GitHub</a>
+            <a href="https://t.me/@rifvlpr" target="_blank">💬 Telegram</a>
+            <a href="https://instagram.com/_syarifdvlpr" target="_blank">📸 Instagram</a>
+        </div>
+    </footer>
+
+    <script src="scripts/script.js"></script>
+</body>
+</html>
